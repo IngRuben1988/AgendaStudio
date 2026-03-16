@@ -1,0 +1,19 @@
+Description:
+  .NET Add Command
+
+Usage:
+  dotnet add [<PROJECT | FILE>] [command] [options]
+
+Arguments:
+  <PROJECT | FILE>  The project file or C# file-based app to operate on. If a 
+                    file is not specified, the command will search the current 
+                    directory for a project file. [default: 
+                    /Users/rmagana/Documents/Proyects/AgendaStudio/]
+
+Options:
+  -?, -h, --help  Show command line help.
+
+Commands:
+  package <packageId>       Add a NuGet package reference to the project.
+  reference <PROJECT_PATH>  Add a project-to-project reference to the project.
+

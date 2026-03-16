@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Maui" Version="14.0.1" />
+    <PackageReference Include="MailKit" Version="4.15.1" />
+    <PackageReference Include="MimeKit" Version="4.15.1" />
+    <PackageReference Include="Plugin.LocalNotification" Version="13.0.0" />
+  </ItemGroup>
+<ItemGroup>
+  <ProjectReference Include="..\AgendaStudio.Core\AgendaStudio.Core.csproj" />
+  <ProjectReference Include="..\AgendaStudio.Application\AgendaStudio.Application.csproj" />
+</ItemGroup>
+
+
+</Project>
